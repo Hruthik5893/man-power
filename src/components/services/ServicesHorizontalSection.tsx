@@ -7,6 +7,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ArrowUpRight } from "lucide-react";
 import { ALL_SERVICES } from "@/config/services";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/services.css";
 
 export function ServicesHorizontalSection() {
@@ -117,7 +118,7 @@ export function ServicesHorizontalSection() {
           >
             <div className="service-parallax-media">
               <Image
-                src={service.image}
+                src={assetPath(service.image)}
                 alt={service.imageAlt}
                 fill
                 sizes="(max-width: 960px) 100vw, 55vw"

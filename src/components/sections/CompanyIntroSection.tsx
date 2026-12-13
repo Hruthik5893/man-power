@@ -7,6 +7,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ArrowRight } from "lucide-react";
 import { COMPANY } from "@/config/company";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/sections.css";
 
 export function CompanyIntroSection() {
@@ -52,7 +53,7 @@ export function CompanyIntroSection() {
             <p className="intro-year">{COMPANY.foundedYear}</p>
             <div className="intro-media" style={{ marginTop: "1.5rem" }}>
               <Image
-                src="/images/about-team.jpg"
+                src={assetPath("/images/about-team.jpg")}
                 alt="Industrial engineers and site supervisors reviewing operations"
                 fill
                 sizes="(max-width: 960px) 100vw, 42vw"

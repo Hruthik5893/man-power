@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { COMPANY, CORE_VALUES } from "@/config/company";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/home2.css";
 
 type TabKey = "vision" | "mission" | "values" | "statutory";
@@ -102,7 +103,7 @@ export function Home2Tabs() {
 
           <div className="internal-media">
             <Image
-              src="/images/about-team.jpg"
+              src={assetPath("/images/about-team.jpg")}
               alt="KBM Manpower Supply supervisors reviewing facility operations"
               fill
               sizes="(max-width: 960px) 100vw, 45vw"

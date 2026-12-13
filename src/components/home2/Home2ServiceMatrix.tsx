@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { ALL_SERVICES } from "@/config/services";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/home2.css";
 
 export function Home2ServiceMatrix() {
@@ -30,7 +31,7 @@ export function Home2ServiceMatrix() {
               </div>
               <div className="h2-matrix-thumb">
                 <Image
-                  src={service.image}
+                  src={assetPath(service.image)}
                   alt={service.imageAlt}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw"

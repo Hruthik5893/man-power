@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { INDUSTRIES_LIST } from "@/config/industries";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/home2.css";
 
 export function Home2Sectors() {
@@ -19,7 +20,7 @@ export function Home2Sectors() {
           {INDUSTRIES_LIST.map((industry) => (
             <div key={industry.id} className="h2-sector-tile">
               <Image
-                src={industry.image}
+                src={assetPath(industry.image)}
                 alt={industry.imageAlt}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 25vw"

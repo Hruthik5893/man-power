@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { COMPANY } from "@/config/company";
 import { ALL_SERVICES } from "@/config/services";
 import { INDUSTRIES_LIST } from "@/config/industries";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/home2.css";
 
 export function Home2Hero() {
@@ -49,7 +50,7 @@ export function Home2Hero() {
         <div className="h2-hero-media">
           <div className="h2-main-img">
             <Image
-              src="/images/hero-industrial.jpg"
+              src={assetPath("/images/hero-industrial.jpg")}
               alt="KBM Manpower Supply industrial supervisors and technicians"
               fill
               priority

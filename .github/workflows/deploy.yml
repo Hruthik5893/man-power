@@ -41,6 +41,7 @@ jobs:
       - name: Build static site
         env:
           GITHUB_PAGES: "true"
+          NEXT_PUBLIC_BASE_PATH: "/man-power"
           NEXT_PUBLIC_SITE_URL: "https://hruthik5893.github.io/man-power"
         run: npx next build
 

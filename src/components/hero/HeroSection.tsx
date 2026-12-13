@@ -6,6 +6,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ArrowRight } from "lucide-react";
 import { MagneticLink } from "@/components/animations/MagneticLink";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/hero.css";
 
 export function HeroSection() {
@@ -53,7 +54,7 @@ export function HeroSection() {
     <section ref={sectionRef} className="hero-section">
       <div ref={mediaRef} className="hero-video-wrap">
         <Image
-          src="/images/hero-industrial.jpg"
+          src={assetPath("/images/hero-industrial.jpg")}
           alt="KBM Manpower Supply industrial workforce"
           fill
           priority
@@ -70,12 +71,12 @@ export function HeroSection() {
           loop
           playsInline
           preload="metadata"
-          poster="/images/hero-industrial.jpg"
+          poster={assetPath("/images/hero-industrial.jpg")}
           onCanPlay={() => setVideoReady(true)}
           onError={() => setVideoReady(false)}
           aria-hidden="true"
         >
-          <source src="/videos/hero.mp4" type="video/mp4" />
+          <source src={assetPath("/videos/hero.mp4")} type="video/mp4" />
         </video>
 
         <div className="hero-video-scrim" />

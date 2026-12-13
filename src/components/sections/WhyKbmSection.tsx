@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { CORE_VALUES } from "@/config/company";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/sections.css";
 
 const VALUE_IMAGES = [
@@ -53,7 +54,7 @@ export function WhyKbmSection() {
 
           <div className="values-photo">
             <Image
-              src={VALUE_IMAGES[activeIdx] ?? VALUE_IMAGES[0]}
+              src={assetPath(VALUE_IMAGES[activeIdx] ?? VALUE_IMAGES[0])}
               alt={CORE_VALUES[activeIdx]?.title ?? "KBM Core Values"}
               fill
               sizes="(max-width: 960px) 100vw, 40vw"

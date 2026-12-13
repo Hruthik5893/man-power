@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import { INDUSTRIES_LIST } from "@/config/industries";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/sections.css";
 
 export function IndustriesSection() {
@@ -74,7 +75,7 @@ export function IndustriesSection() {
           <div className="industry-stage">
             <div ref={frameRef} className="industry-stage-frame">
               <Image
-                src={active.image}
+                src={assetPath(active.image)}
                 alt={active.imageAlt}
                 fill
                 sizes="(max-width: 960px) 100vw, 50vw"

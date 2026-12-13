@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Breadcrumbs, type BreadcrumbItem } from "@/components/seo/Breadcrumbs";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/internal.css";
 
 interface PageHeroProps {
@@ -22,7 +23,7 @@ export function PageHero({
   return (
     <section className="page-hero">
       <Image
-        src={image}
+        src={assetPath(image)}
         alt={imageAlt}
         fill
         priority

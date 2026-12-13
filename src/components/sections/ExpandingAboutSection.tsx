@@ -7,6 +7,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ArrowRight } from "lucide-react";
 import { COMPANY } from "@/config/company";
+import { assetPath } from "@/lib/utils/asset";
 import "@/styles/expanding-about.css";
 
 export function ExpandingAboutSection() {
@@ -94,7 +95,7 @@ export function ExpandingAboutSection() {
         <div ref={frameRef} className="expand-frame">
           <Image
             ref={imgRef}
-            src="/images/about-team.jpg"
+            src={assetPath("/images/about-team.jpg")}
             alt="KBM Manpower Supply supervisors and engineers inside a manufacturing facility"
             fill
             sizes="100vw"
