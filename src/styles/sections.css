@@ -1,0 +1,350 @@
+/* Company Introduction — pinned editorial split */
+.intro-section {
+  background-color: var(--mist);
+  color: var(--ink);
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.intro-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--mist-deep);
+}
+
+.intro-media img {
+  object-fit: cover;
+}
+
+.intro-year {
+  font-size: clamp(3.6rem, 7vw, 6.2rem);
+  font-weight: 800;
+  line-height: 0.88;
+  color: var(--silk);
+  letter-spacing: -0.04em;
+}
+
+.intro-chapters {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+.intro-chapter {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.intro-chapter p {
+  margin-top: 1rem;
+  color: var(--ink-muted);
+  font-size: var(--text-lead);
+  line-height: 1.6;
+}
+
+.intro-meta-row {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--hairline-dark);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.25rem;
+}
+
+.intro-meta-key {
+  font-size: var(--text-micro);
+  color: var(--ink-muted);
+  margin-bottom: 0.25rem;
+}
+
+.intro-meta-val {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Industries Interactive Showcase — clean white canvas with selective KBM blue */
+.industries-section {
+  background-color: #ffffff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.industries-grid {
+  margin-top: clamp(2.5rem, 4vw, 4rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+.industry-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.industry-row-btn {
+  width: 100%;
+  text-align: left;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--hairline-dark);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--ink-muted);
+  transition: color var(--transition-fast), padding-left var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.industry-row-btn:hover,
+.industry-row-btn.is-active {
+  color: var(--silk);
+  padding-left: 0.75rem;
+  border-bottom-color: var(--silk);
+}
+
+.industry-row-title {
+  font-size: clamp(1.35rem, 2.3vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.industry-row-index {
+  font-size: var(--text-small);
+  color: var(--silk);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.industry-stage {
+  position: relative;
+}
+
+.industry-stage-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--mist-deep);
+}
+
+.industry-stage-frame img {
+  object-fit: cover;
+}
+
+.industry-stage-caption {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.industry-stage-caption h3 {
+  font-size: var(--text-h3);
+  color: var(--ink);
+}
+
+.industry-stage-caption p {
+  margin-top: 0.75rem;
+  color: var(--ink-muted);
+}
+
+/* Why KBM ruled editorial ledger */
+.values-ledger {
+  margin-top: clamp(2.5rem, 4vw, 4rem);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 4vw, 4.5rem);
+  align-items: start;
+}
+
+.values-list {
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.values-item {
+  width: 100%;
+  text-align: left;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--hairline-dark);
+  transition: border-color var(--transition-fast);
+}
+
+.values-item.is-active {
+  border-bottom-color: var(--silk);
+}
+
+.values-item-title {
+  font-size: clamp(1.5rem, 2.5vw, 2.3rem);
+  font-weight: 700;
+  color: var(--ink);
+  transition: color var(--transition-fast);
+}
+
+.values-item.is-active .values-item-title {
+  color: var(--silk);
+}
+
+.values-item-desc {
+  margin-top: 0.75rem;
+  color: var(--ink-muted);
+  max-width: 56ch;
+}
+
+.values-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid var(--hairline-dark);
+}
+
+.values-photo img {
+  object-fit: cover;
+}
+
+/* Vision & Mission typographic statement */
+.vm-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.vm-block {
+  padding-top: 2rem;
+  border-top: 2px solid var(--silk);
+}
+
+.vm-heading {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  color: var(--silk);
+  margin-bottom: 1rem;
+}
+
+.vm-quote {
+  font-size: clamp(1.2rem, 2vw, 1.7rem);
+  line-height: 1.48;
+  color: var(--ink);
+  font-weight: 400;
+  max-width: 44ch;
+}
+
+/* Client horizontal marquee */
+.clients-marquee-wrap {
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+  width: 100%;
+  max-width: 100vw;
+  overflow: hidden;
+  border-block: 1px solid var(--hairline-dark);
+  padding-block: 1.75rem;
+}
+
+.clients-marquee-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: clamp(3rem, 6vw, 5.5rem);
+  animation: kbm-marquee 26s linear infinite;
+}
+
+.clients-marquee-track:hover,
+.clients-marquee-track:focus-within {
+  animation-play-state: paused;
+}
+
+.client-wordmark {
+  font-size: clamp(1.4rem, 2.5vw, 2.2rem);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(3rem, 6vw, 5.5rem);
+}
+
+.client-dot {
+  width: 6px;
+  height: 6px;
+  background-color: var(--brass);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+@keyframes kbm-marquee {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Contact CTA band */
+.cta-band {
+  background-color: var(--silk);
+  color: var(--mist);
+  border-top: 1px solid var(--brass-line);
+}
+
+.cta-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  width: 100%;
+}
+
+@media (max-width: 480px) {
+  .cta-actions a {
+    width: 100%;
+  }
+}
+
+@media (min-width: 960px) {
+  .cta-actions {
+    width: auto;
+  }
+  .intro-grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .intro-sticky {
+    position: sticky;
+    top: calc(var(--header-h) + 2.5rem);
+  }
+
+  .industries-grid {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  }
+
+  .values-ledger {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+
+  .vm-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cta-layout {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}

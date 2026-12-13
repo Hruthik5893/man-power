@@ -1,0 +1,80 @@
+.splash-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  background-color: var(--silk-deep);
+  color: #ffffff;
+  pointer-events: all;
+  overflow: hidden;
+  will-change: clip-path, opacity;
+}
+
+.splash-svg-logo {
+  width: 128px;
+  height: 128px;
+  display: block;
+}
+
+.splash-ring-dash {
+  transform-origin: 64px 64px;
+  animation: splash-spin 10s linear infinite;
+}
+
+.splash-wordmark {
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #ffffff;
+  text-align: center;
+}
+
+.splash-tagline {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.72);
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.splash-rail {
+  width: min(260px, 64vw);
+  height: 2px;
+  background-color: rgba(255, 255, 255, 0.16);
+  overflow: hidden;
+}
+
+.splash-progress {
+  width: 100%;
+  height: 100%;
+  background-color: var(--brass);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.splash-horizon {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+  max-height: 110px;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+@keyframes splash-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-overlay {
+    display: none;
+  }
+}

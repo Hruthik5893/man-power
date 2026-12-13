@@ -1,0 +1,53 @@
+:root {
+  /* Clean white canvas + selective KBM PDF Royal Blue & Gold accents */
+  --silk: #1b3668;        /* KBM Logo Royal Navy Blue — selective dark bands */
+  --silk-deep: #122548;   /* Deep Navy — hero fallback & footer */
+  --steel: #1b3668;       /* Unified KBM Navy Blue — calculator anchor */
+  --steel-deep: #122548;  /* Deep Navy — elevated surfaces on blue */
+  --brass: #d4a82a;       /* KBM Logo Star Gold — subtle highlights & rules */
+  --brass-soft: #e3bf55;
+  --brass-line: rgba(212, 168, 42, 0.36);
+  --forest: #1b3668;      /* Kept subtle via white override on Industries */
+  --forest-deep: #122548;
+  --mist: #ffffff;        /* Pure crisp white primary layout */
+  --mist-deep: #f4f6f9;   /* Whisper-light off-white surface */
+  --ink: #14181f;         /* Primary dark ink on white */
+  --ink-muted: #4b5563;
+  --light-muted: rgba(255, 255, 255, 0.84);
+  --hairline-light: rgba(255, 255, 255, 0.16);
+  --hairline-dark: rgba(20, 24, 31, 0.12);
+
+  /* Typography */
+  --font-sans: var(--font-poppins), "Poppins", system-ui, sans-serif;
+  --font-telugu: var(--font-noto-telugu), "Noto Sans Telugu", sans-serif;
+
+  /* Fluid editorial scale */
+  --text-hero: clamp(3rem, 7.6vw, 6.8rem);
+  --text-h2: clamp(2.15rem, 4.6vw, 4.2rem);
+  --text-h3: clamp(1.4rem, 2.2vw, 2rem);
+  --text-lead: clamp(1.05rem, 1.35vw, 1.25rem);
+  --text-body: clamp(0.95rem, 1vw, 1.05rem);
+  --text-small: 0.875rem;
+  --text-micro: 0.78rem;
+
+  /* Fluid spacing */
+  --gutter: clamp(1rem, 4vw, 4rem);
+  --section-py: clamp(3.5rem, 8.5vw, 8.5rem);
+  --header-h: 68px;
+
+  /* Architectural geometry (minimal radii) */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+
+  /* Easing */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 220ms var(--ease-editorial);
+  --transition-mid: 420ms var(--ease-editorial);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-h: 76px;
+  }
+}

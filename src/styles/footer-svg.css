@@ -1,0 +1,216 @@
+.footer-art-wrap {
+  width: 100%;
+  background-color: #0d1b36;
+  border-top: 1px solid rgba(212, 168, 42, 0.22);
+  overflow: hidden;
+  line-height: 0;
+}
+
+.footer-art-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 92px;
+  max-height: 220px;
+}
+
+.art-draw {
+  stroke-dasharray: 2400;
+  stroke-dashoffset: 0;
+  animation: kbm-line-trace 6s ease-in-out infinite alternate;
+}
+
+.art-crane-hook {
+  transform-origin: 356px 56px;
+  animation: kbm-crane-sway 5.2s ease-in-out infinite;
+}
+
+.art-steam {
+  animation: kbm-steam-rise 4.4s ease-in-out infinite;
+}
+
+.art-steam.is-delay {
+  animation-delay: 1.5s;
+}
+
+.art-node {
+  animation: kbm-node-pulse 3.2s ease-in-out infinite;
+}
+
+.art-node.is-b {
+  animation-delay: 1s;
+}
+
+.art-node.is-c {
+  animation-delay: 2s;
+}
+
+.art-arc-flow {
+  stroke-dasharray: 10 10;
+  animation: kbm-arc-dash 20s linear infinite;
+}
+
+.art-gear {
+  transform-origin: 760px 148px;
+  animation: kbm-gear-spin 18s linear infinite;
+}
+
+.art-worker {
+  animation: kbm-worker-sway 4.8s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+
+.art-worker.is-b {
+  animation-delay: 1.2s;
+}
+
+.art-worker.is-c {
+  animation-delay: 2.4s;
+}
+
+/* Infinite working motions */
+.art-arm-wrench {
+  transform-box: view-box;
+  transform-origin: 432px 150px;
+  animation: kbm-wrench-work 1.8s ease-in-out infinite;
+}
+
+.art-arm-check {
+  transform-box: view-box;
+  transform-origin: 654px 151px;
+  animation: kbm-check-work 2.6s ease-in-out infinite;
+}
+
+.art-mop-sweep {
+  transform-box: view-box;
+  transform-origin: 849px 150px;
+  animation: kbm-mop-sweep 2.2s ease-in-out infinite;
+}
+
+.art-guard-patrol {
+  animation: kbm-guard-patrol 7.5s ease-in-out infinite;
+}
+
+@keyframes kbm-worker-sway {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes kbm-wrench-work {
+  0%,
+  100% {
+    transform: rotate(-18deg);
+  }
+  50% {
+    transform: rotate(22deg);
+  }
+}
+
+@keyframes kbm-check-work {
+  0%,
+  100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes kbm-mop-sweep {
+  0%,
+  100% {
+    transform: rotate(-14deg);
+  }
+  50% {
+    transform: rotate(16deg);
+  }
+}
+
+@keyframes kbm-guard-patrol {
+  0%,
+  100% {
+    transform: translateX(-18px);
+  }
+  50% {
+    transform: translateX(26px);
+  }
+}
+
+@keyframes kbm-line-trace {
+  from {
+    stroke-opacity: 0.45;
+  }
+  to {
+    stroke-opacity: 0.95;
+  }
+}
+
+@keyframes kbm-crane-sway {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes kbm-steam-rise {
+  0% {
+    transform: translateY(4px);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(-22px);
+    opacity: 0;
+  }
+}
+
+@keyframes kbm-node-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.35);
+  }
+}
+
+@keyframes kbm-arc-dash {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
+
+@keyframes kbm-gear-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-draw,
+  .art-crane-hook,
+  .art-steam,
+  .art-node,
+  .art-arc-flow,
+  .art-gear,
+  .art-worker,
+  .art-arm-wrench,
+  .art-arm-check,
+  .art-mop-sweep,
+  .art-guard-patrol {
+    animation: none;
+  }
+}

@@ -1,0 +1,71 @@
+.reveal-section {
+  background-color: #ffffff;
+  color: var(--ink);
+  padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  border-bottom: 1px solid var(--hairline-dark);
+  overflow: hidden;
+}
+
+.reveal-grid {
+  width: 100%;
+  padding-inline: var(--gutter);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 4vw, 3rem);
+}
+
+.reveal-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.reveal-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--mist-deep);
+}
+
+.reveal-frame img {
+  object-fit: cover;
+  will-change: transform;
+}
+
+.reveal-caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--hairline-dark);
+  padding-bottom: 0.75rem;
+}
+
+.reveal-title {
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.reveal-index {
+  font-size: var(--text-small);
+  color: var(--silk);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 768px) {
+  .reveal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reveal-item-wide {
+    grid-column: 1 / -1;
+  }
+
+  .reveal-item-wide .reveal-frame {
+    aspect-ratio: 21 / 9;
+  }
+}

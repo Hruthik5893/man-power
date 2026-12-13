@@ -1,0 +1,145 @@
+.services-section {
+  background-color: #ffffff;
+  color: var(--ink);
+  overflow: hidden;
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.services-head {
+  padding-inline: var(--gutter);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.services-head-copy {
+  max-width: 52ch;
+  color: var(--ink-muted);
+}
+
+.services-progress-rail {
+  margin-top: 2.5rem;
+  width: 100%;
+  height: 2px;
+  background-color: var(--hairline-dark);
+  position: relative;
+}
+
+.services-progress-fill {
+  height: 100%;
+  width: 100%;
+  background-color: var(--silk);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+/* Vertical parallax editorial list */
+.services-parallax-list {
+  margin-top: clamp(2.5rem, 5vw, 4.5rem);
+  padding-inline: var(--gutter);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3rem, 6vw, 5.5rem);
+}
+
+.service-parallax-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(1.5rem, 3.5vw, 3.5rem);
+  align-items: center;
+  padding-top: clamp(2rem, 3.5vw, 3rem);
+  border-top: 1px solid var(--hairline-dark);
+  color: var(--ink);
+  will-change: transform, opacity;
+}
+
+.service-parallax-row:hover {
+  border-top-color: var(--silk);
+}
+
+.service-parallax-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--mist-deep);
+}
+
+.service-parallax-media img {
+  object-fit: cover;
+  will-change: transform;
+  transition: transform 0.65s var(--ease-editorial);
+}
+
+.service-parallax-row:hover .service-parallax-media img {
+  transform: scale(1.04);
+}
+
+.service-parallax-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  max-width: 38rem;
+}
+
+.service-index {
+  font-size: var(--text-small);
+  font-weight: 700;
+  color: var(--silk);
+  font-variant-numeric: tabular-nums;
+}
+
+.service-title {
+  font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  line-height: 1.05;
+}
+
+.service-summary {
+  color: var(--ink-muted);
+  font-size: var(--text-lead);
+  line-height: 1.6;
+}
+
+.service-link-row {
+  margin-top: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: var(--text-small);
+  font-weight: 600;
+  color: var(--silk);
+  border-bottom: 1px solid var(--brass);
+  padding-bottom: 0.2rem;
+  transition: color var(--transition-fast), gap var(--transition-fast);
+}
+
+.service-parallax-row:hover .service-link-row {
+  color: var(--brass);
+  gap: 0.7rem;
+}
+
+@media (min-width: 960px) {
+  .services-head {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+
+  .service-parallax-row {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  }
+
+  .service-parallax-row.is-reversed .service-parallax-media {
+    order: 2;
+  }
+
+  .service-parallax-row.is-reversed .service-parallax-content {
+    order: 1;
+  }
+}

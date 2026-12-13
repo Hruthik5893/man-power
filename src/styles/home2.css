@@ -1,0 +1,294 @@
+/* Home 2 — Swiss-Grid Editorial Layout (clean white + selective KBM blue) */
+.h2-hero {
+  padding-top: calc(var(--header-h) + clamp(2rem, 4vw, 3.5rem));
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+  background-color: #ffffff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.h2-hero-grid {
+  width: 100%;
+  padding-inline: var(--gutter);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: center;
+}
+
+.h2-hero-title {
+  font-size: clamp(2.6rem, 6.2vw, 5.4rem);
+  font-weight: 800;
+  line-height: 0.94;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.h2-hero-title em {
+  font-style: normal;
+  color: var(--silk);
+}
+
+.h2-hero-lead {
+  margin-top: 1.5rem;
+  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 50ch;
+}
+
+.h2-hero-actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.h2-hero-meta {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--hairline-dark);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.h2-meta-num {
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  font-weight: 800;
+  color: var(--silk);
+  line-height: 1;
+}
+
+.h2-meta-label {
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.h2-hero-media {
+  position: relative;
+}
+
+.h2-main-img {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 4.4;
+  overflow: hidden;
+  border: 1px solid var(--hairline-dark);
+  background-color: var(--mist-deep);
+}
+
+.h2-main-img img {
+  object-fit: cover;
+}
+
+/* Manifesto blue strip */
+.h2-manifesto {
+  background-color: var(--silk);
+  color: #ffffff;
+  padding: clamp(2.5rem, 5vw, 4rem) var(--gutter);
+}
+
+.h2-manifesto-text {
+  font-size: clamp(1.4rem, 2.8vw, 2.4rem);
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  max-width: 44ch;
+}
+
+/* 3-column hairline capability matrix */
+.h2-matrix-section {
+  background-color: var(--mist-deep);
+  border-bottom: 1px solid var(--hairline-dark);
+}
+
+.h2-matrix-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--hairline-dark);
+  border-left: 1px solid var(--hairline-dark);
+}
+
+.h2-matrix-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-right: 1px solid var(--hairline-dark);
+  border-bottom: 1px solid var(--hairline-dark);
+  transition: background-color var(--transition-fast);
+}
+
+.h2-matrix-cell:hover {
+  background-color: #f8fafe;
+}
+
+.h2-matrix-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--silk);
+}
+
+.h2-matrix-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: var(--mist-deep);
+}
+
+.h2-matrix-thumb img {
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-editorial);
+}
+
+.h2-matrix-cell:hover .h2-matrix-thumb img {
+  transform: scale(1.05);
+}
+
+.h2-matrix-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.h2-matrix-desc {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+/* Interactive tabbed overview */
+.h2-tabs-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--hairline-dark);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.h2-tab-btn {
+  padding: 0.65rem 1.2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  border: 1px solid var(--hairline-dark);
+  background-color: #ffffff;
+  transition: all var(--transition-fast);
+}
+
+.h2-tab-btn.is-active {
+  background-color: var(--silk);
+  border-color: var(--silk);
+  color: #ffffff;
+}
+
+.h2-tabs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+
+/* Sectors blue mosaic */
+.h2-sectors-band {
+  background-color: var(--silk);
+  color: #ffffff;
+}
+
+.h2-sectors-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.h2-sector-tile {
+  position: relative;
+  min-height: 220px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background-color: var(--silk-deep);
+}
+
+.h2-sector-tile img {
+  object-fit: cover;
+  opacity: 0.65;
+  transition: transform 0.6s var(--ease-editorial), opacity 0.4s ease;
+}
+
+.h2-sector-tile:hover img {
+  transform: scale(1.06);
+  opacity: 0.85;
+}
+
+.h2-sector-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(18, 37, 72, 0.15) 0%, rgba(18, 37, 72, 0.9) 100%);
+}
+
+.h2-sector-copy {
+  position: absolute;
+  inset-inline: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 2;
+}
+
+.h2-sector-copy h3 {
+  font-size: 1.35rem;
+  color: #ffffff;
+}
+
+.h2-sector-copy p {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* Contact strip */
+.h2-contact-strip {
+  background-color: var(--mist-deep);
+  border-top: 1px solid var(--hairline-dark);
+}
+
+.h2-contact-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .h2-matrix-grid,
+  .h2-sectors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .h2-hero-grid,
+  .h2-tabs-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  }
+
+  .h2-matrix-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .h2-sectors-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .h2-contact-row {
+    grid-template-columns: 1fr auto;
+  }
+}
