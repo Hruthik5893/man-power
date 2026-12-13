@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { COMPANY } from "@/config/company";
 import { ALL_SERVICES } from "@/config/services";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const staticPaths = [
