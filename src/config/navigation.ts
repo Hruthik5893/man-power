@@ -7,7 +7,7 @@ export const PRIMARY_NAV_LINKS: NavLinkItem[] = [
   { label: "Services", href: "/services" },
   { label: "Industries", href: "/#industries" },
   { label: "Clients", href: "/clients" },
-  { label: "Contact", href: "/contact" },
+  // { label: "Contact", href: "/contact" },
 ];
 
 export const ABOUT_SUB_LINKS: NavLinkItem[] = [
